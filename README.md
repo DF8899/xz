@@ -2,11 +2,11 @@
 
 <img src="web/public/logo.png" width="140" alt="XZ" />
 
-# XZ
+# XZ — AI 自主攻防演练平台（Autonomous AI Security Assessment Platform）
 
-**AI 自主攻防演练平台 · 边界识别 / 网络纵深 / 多出口容灾 / 报告自动化**
+**基于 ARTEX 二次开发 · 多 Agent 协作渗透 / 边界识别 / 网络纵深 / 多出口容灾 / 报告自动化**
 
-[![Release](https://img.shields.io/github/v/release/DF8899/xz?label=版本&color=blue)](https://github.com/DF8899/xz/releases)
+[![Release](https://img.shields.io/github/v/release/DF8899/xz-pentest?label=版本&color=blue)](https://github.com/DF8899/xz-pentest/releases)
 [![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 ![Go](https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Docker-lightgrey)
@@ -21,9 +21,14 @@
 
 ## 这是什么
 
-XZ 是一个让大模型自主推进攻防演练的控制台：你下达目标与授权范围，规划者拆解任务、
+XZ 是基于 **ARTEX** 二次开发、让大模型自主推进攻防演练的控制台：你下达目标与授权范围，规划者拆解任务、
 多个执行者并行推进、双图（全局资产图 + 任务探索图）沉淀进展，发现自动归档并形成证据链，
 最终一键导出评估报告。
+
+XZ is an AI-driven security assessment platform (a fork of ARTEX): you define targets and
+authorized scope, a planner decomposes the task, multiple executors run in parallel, a
+dual-graph (global asset graph + task exploration graph) accumulates progress, and findings
+are auto-archived into an evidence chain for one-click report export.
 
 内置多个评估原子能力 + 领域专家团队 + 多出口代理容灾，配合任意 OpenAI 协议的大模型
 （Anthropic / OpenAI / DeepSeek / 自建网关均可）即可开跑。
@@ -41,8 +46,8 @@ XZ 是一个让大模型自主推进攻防演练的控制台：你下达目标�
 ### 一键安装（推荐）
 
 ```bash
-git clone https://github.com/DF8899/xz.git
-cd xz
+git clone https://github.com/DF8899/xz-pentest.git
+cd xz-pentest
 ./install.sh
 ```
 
@@ -52,8 +57,8 @@ cd xz
 ### Docker Compose
 
 ```bash
-git clone https://github.com/DF8899/xz.git
-cd xz
+git clone https://github.com/DF8899/xz-pentest.git
+cd xz-pentest
 cp .env.example .env          # 填 POSTGRES_PASSWORD、可选 API Key
 docker compose up -d
 # → http://localhost:8787
@@ -176,7 +181,7 @@ Web/API · 支付安全 · 身份认证 · 云 IAM · 容器/K8s · 代码审计
 
 ---
 
-## 与上游的主要差异
+## 与 ARTEX 上游的主要差异
 
 | 维度 | 上游 | XZ |
 | --- | --- | --- |
