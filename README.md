@@ -113,7 +113,7 @@ Web/API · 支付安全 · 身份认证 · 云 IAM · 容器/K8s · 代码审计
 
 <div align="center">
 
-<img src="assets/tg-group.png" alt="XZ 交流群" width="520" />
+<img src="assets/tg-group.png" alt="XZ 交流群" width="740" />
 
 </div>
 
